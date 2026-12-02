@@ -2,7 +2,7 @@
 
 A free, fast, student-focused All India Bar Examination (AIBE) preparation web application built for Indian law graduates and advocates. Hosted statically on **GitHub Pages**.
 
-> **Live Application URL:** **[https://kiru6006.github.io/aibe-exam-preparation-agent/](https://kiru6006.github.io/aibe-exam-preparation-agent/)**  
+> **Live Application URL:** **[https://kiru6006.github.io/exam-law-aibe/](https://kiru6006.github.io/exam-law-aibe/)**  
 > **100% Free • No Login or Accounts Required • Zero Backend/Database Dependencies • Works Offline Once Loaded**
 
 ---
@@ -140,7 +140,7 @@ aibe-exam-preparation-agent/
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/kiru6006/aibe-exam-preparation-agent.git
+git clone https://github.com/kiru6006/exam-law-aibe.git
 cd aibe-exam-preparation-agent
 
 # 2. Install dependencies
